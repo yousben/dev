@@ -1,11 +1,11 @@
 import React, { Component } from "react";
 import { Link } from 'react-router-dom';
-const Portfolio_image = <img src="/profile/assets/images/portfolio/portfolio-4.jpg" alt="AWS Services" />;
-const Portfolio_image2 = <img src="/profile/assets/images/portfolio/portfolio-5.jpg" alt="Full-Stack Development" />;
-const Portfolio_image3 = <img src="/profile/assets/images/portfolio/portfolio-6.jpg" alt="Mobile App | AWS Live Streaming" />;
-const Portfolio_image4 = <img src="/profile/assets/images/portfolio/portfolio-7.jpg" alt="WebRTC | VOIP" />;
-const Portfolio_image5 = <img src="/profile/assets/images/portfolio/portfolio-8.jpg" alt="DevOps Engineering" />;
-const Portfolio_image6 = <img src="/profile/assets/images/portfolio/portfolio-9.jpg" alt="Artificial Intelligence" />;
+const Portfolio_image = <img src="/dev/assets/images/portfolio/portfolio-4.jpg" alt="AWS Services" />;
+const Portfolio_image2 = <img src="/dev/assets/images/portfolio/portfolio-5.jpg" alt="Full-Stack Development" />;
+const Portfolio_image3 = <img src="/dev/assets/images/portfolio/portfolio-6.jpg" alt="Mobile App | AWS Live Streaming" />;
+const Portfolio_image4 = <img src="/dev/assets/images/portfolio/portfolio-7.jpg" alt="WebRTC | VOIP" />;
+const Portfolio_image5 = <img src="/dev/assets/images/portfolio/portfolio-8.jpg" alt="DevOps Engineering" />;
+const Portfolio_image6 = <img src="/dev/assets/images/portfolio/portfolio-9.jpg" alt="Artificial Intelligence" />;
 
 const PortfolioListContent = [
     {

@@ -20,7 +20,7 @@ const SlideList = [
         category: 'Welcome to my World',
         description: '',
         buttonText: 'Download CV',
-        buttonLink: 'https://drive.google.com/file/d/1q0DRR295n9b1t6e7bMzT9GEFbEoSNRln/view?usp=sharing'
+        buttonLink: 'https://drive.google.com/file/d/16FyL8WbqmKny-uN5r-xK9CduRi3jXdD1/view?usp=sharing'
     }
 ]
 const PortfolioLanding = () => {
@@ -158,7 +158,7 @@ const PortfolioLanding = () => {
                             <div className="row row--35">
                                 <div className="col-lg-5">
                                     <div className="thumbnail mt--60">
-                                        <img className="w-100" src="/profile/assets/images/about/about-23.jpg" alt="About Images"/>
+                                        <img className="w-100" src="/dev/assets/images/about/about-23.jpg" alt="About Images"/>
                                     </div>
                                 </div>
                                 <div className="col-lg-7">
@@ -298,7 +298,7 @@ const PortfolioLanding = () => {
             {/* Start COntact Area */}
             <div id="contact" className="fix">
                 <div className="rn-contact-area pbt--120 bg_color--8">
-                    <ContactThree contactImages="/profile/assets/images/about/about-13.jpg" contactTitle="Contact Me" />
+                    <ContactThree contactImages="/dev/assets/images/about/about-13.jpg" contactTitle="Contact Me" />
                 </div>
             </div>
             {/* End COntact Area */}
