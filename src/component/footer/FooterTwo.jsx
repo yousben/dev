@@ -4,8 +4,8 @@ import DiscordIcon from '../Icons/discord';
 
 const SocialShare = [
     // {Social: <FaFacebookF /> , link: 'https://www.facebook.com/'},
-    {Social: <FaLinkedinIn /> , link: 'https://www.linkedin.com/in/james-j-3868773a8/'},
-    {Social: <FaGithub /> , link: 'https://github.com/jamesjintech'},
+    {Social: <FaLinkedinIn /> , link: 'https://www.linkedin.com/in/youssef-ben-messaoud-341412145/'},
+    {Social: <FaGithub /> , link: 'https://github.com/yousben'},
     {Social: <DiscordIcon /> , link: 'https://discord.com/users/1461449186292797492'},
     {Social: <FaTelegramPlane /> , link: 'https://t.me/fulldev79'},
 ];
@@ -36,7 +36,7 @@ const FooterTwo = () => {
                     <div className="col-lg-4 col-md-12 col-sm-12 col-12">
                         <div className="inner text-lg-right text-center mt_md--20 mt_sm--20">
                             <div className="text">
-                                <p>Copyright © 2026 James Jin. All Rights Reserved.</p>
+                                <p>Copyright © 2026 Youssef Ben Messaoud. All Rights Reserved.</p>
                             </div>
                         </div>
                     </div>

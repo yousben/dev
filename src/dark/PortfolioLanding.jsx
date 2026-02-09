@@ -29,7 +29,7 @@ const PortfolioLanding = () => {
         const PostList = BlogContent.slice(0 , 3);
     return (
         <div className="active-dark bg_color--9">
-            <Helmet pageTitle="Portfolio Landing" title="Shan Ram" />
+            <Helmet pageTitle="Portfolio Landing" title="Youssef Ben" />
 
             <HeaderThree homeLink="/" logo="symbol-dark" color="color-black"/>
             
@@ -127,15 +127,16 @@ const PortfolioLanding = () => {
                                     <div className="col-lg-12">
                                         <div className={`inner ${value.textPosition}`}>
                                             {value.category ? <span>{value.category}</span> : ''}
-                                            <h1 className="title">I’m James Jin <br/>
+                                            <h1 className="title">I’m Youssef Ben Messaoud<br/>
                                             <TextLoop>
                                                 <span className="theme-gradient"> Sr. Mobile & Web Dev</span>
                                                 <span> AWS <span className="theme-gradient">Certificated</span> Dev</span>
                                                 <span> BlockChain Dev</span>
                                                 <span className="theme-gradient"> IaC & DevOps Engineer</span>
+                                                <span className="theme-gradient"> Data Engineer & AI Developer</span>
                                             </TextLoop>{" "}
                                             </h1>
-                                            <h2>based in Canada.</h2>
+                                            <h2>based in Morocco.</h2>
                                             {value.description ? <p className="description">{value.description}</p> : ''}
                                             {value.buttonText ? <div className="slide-btn mt--30"><a className="btn-default btn-border btn-opacity" target="_blank" rel="noopener noreferrer" href={`${value.buttonLink}`}>{value.buttonText}</a></div> : ''}
                                         </div>

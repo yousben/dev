@@ -6,8 +6,8 @@ import DiscordIcon from "../Icons/discord";
 
 const SocialShare = [
     // {Social: <FaFacebookF /> , link: 'https://www.facebook.com/'},
-    {Social: <FaLinkedinIn /> , link: 'https://www.linkedin.com/in/james-j-3868773a8/'},
-    {Social: <FaGithub /> , link: 'https://github.com/jamesjintech'},
+    {Social: <FaLinkedinIn /> , link: 'https://www.linkedin.com/in/youssef-ben-messaoud-341412145/'},
+    {Social: <FaGithub /> , link: 'https://github.com/yousben'},
     {Social: <DiscordIcon /> , link: 'https://discord.com/users/1461449186292797492'},
     {Social: <FaTelegramPlane /> , link: 'https://t.me/fulldev79'},
 ]

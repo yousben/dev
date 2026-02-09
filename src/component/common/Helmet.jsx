@@ -8,7 +8,7 @@ class PageHelmet extends Component{
             <React.Fragment>
                 <Helmet>
                     <meta charSet="utf-8" />
-                    <title>James Jin</title>
+                    <title>Youssef Ben</title>
                     <meta name="robots" content="noindex, follow" />
                     <meta name="description" content="A remote creative agency" />
                     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
