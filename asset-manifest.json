@@ -1,8 +1,8 @@
 {
   "files": {
     "main.css": "/dev/static/css/main.cd35ac3a.chunk.css",
-    "main.js": "/dev/static/js/main.80860835.chunk.js",
-    "main.js.map": "/dev/static/js/main.80860835.chunk.js.map",
+    "main.js": "/dev/static/js/main.2ae57eaa.chunk.js",
+    "main.js.map": "/dev/static/js/main.2ae57eaa.chunk.js.map",
     "runtime~main.js": "/dev/static/js/runtime~main.baf854e5.js",
     "runtime~main.js.map": "/dev/static/js/runtime~main.baf854e5.js.map",
     "static/css/2.728a9794.chunk.css": "/dev/static/css/2.728a9794.chunk.css",
@@ -11,7 +11,7 @@
     "static/js/3.e6429ce8.chunk.js": "/dev/static/js/3.e6429ce8.chunk.js",
     "static/js/3.e6429ce8.chunk.js.map": "/dev/static/js/3.e6429ce8.chunk.js.map",
     "index.html": "/dev/index.html",
-    "precache-manifest.e722b45a6021691910d6159687a273ee.js": "/dev/precache-manifest.e722b45a6021691910d6159687a273ee.js",
+    "precache-manifest.9d3dc8f19ae99faba348bd726306a6c7.js": "/dev/precache-manifest.9d3dc8f19ae99faba348bd726306a6c7.js",
     "service-worker.js": "/dev/service-worker.js",
     "static/css/2.728a9794.chunk.css.map": "/dev/static/css/2.728a9794.chunk.css.map",
     "static/css/main.cd35ac3a.chunk.css.map": "/dev/static/css/main.cd35ac3a.chunk.css.map",
